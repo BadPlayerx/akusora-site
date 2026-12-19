@@ -205,7 +205,6 @@ function genererConseil() {
 
 document.getElementById("bouton").addEventListener("click", genererTitre);
 document.getElementById("boutonIdee").addEventListener("click", genererIdee);
-document.getElementById("boutonClip").addEventListener("click", genererClip);
 document.getElementById("boutonDescription").addEventListener("click", genererDescription);
 document.getElementById("boutonHashtag").addEventListener("click", genererHashtags);
 document.getElementById("boutonPlanning").addEventListener("click", genererPlanning);
